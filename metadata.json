@@ -1,0 +1,6 @@
+{
+  "name": "REMENUX",
+  "description": "Website premium berdesain modern futuristik untuk sistem pemesanan online serta reservasi meja digital pada kafe REMENUX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
